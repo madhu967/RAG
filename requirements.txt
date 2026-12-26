@@ -8,3 +8,4 @@ cohere
 langchain-community
 beautifulsoup4
 langchain-huggingface
+sentence-transformers
